@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Galeria | Betina Ruiz</title>
+    <link rel="stylesheet" href="style.css?v=3.0">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Betina Ruiz</h1>
+            <p class="subtitle">Professora de Português / Ghost Writer / Revisora</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <a href="mailto:betinasruiz@gmail.com">betinasruiz@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <a href="tel:+351911948673">+351 911 948 673</a>
+                </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <a href="https://maps.google.com/?q=Guimarães,Portugal" target="_blank">Guimarães, Portugal</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <ul class="mobile-menu" id="mobileMenu">
+            <li><a href="index.html#servicos" onclick="closeMenu()">Serviços</a></li>
+            <li><a href="index.html#contato" onclick="closeMenu()">Contato</a></li>
+            <li><a href="sobre.html" onclick="closeMenu()">Sobre Mim</a></li>
+            <li><a href="publicacoes.html" onclick="closeMenu()">Publicações</a></li>
+            <li><a href="galeria.html" onclick="closeMenu()">Galeria</a></li>
+        </ul>
+        
+        <ul class="desktop-menu">
+            <li><a href="index.html#servicos">Serviços</a></li>
+            <li><a href="index.html#contato">Contato</a></li>
+            <li><a href="sobre.html">Sobre Mim</a></li>
+            <li><a href="publicacoes.html">Publicações</a></li>
+            <li><a href="galeria.html" class="active">Galeria</a></li>
+        </ul>
+    </nav>
+
+    <section id="galeria-completo">
+        <div class="container">
+            <h2>Galeria</h2>
+            <p class="section-intro">Alguns dos meus projetos, publicações, atividades acadêmicas e impressos ao longo da carreira</p>
+            
+            <div class="galeria-filters">
+                <button class="galeria-filter-btn active" data-filter="all">Todos</button>
+                <button class="galeria-filter-btn" data-filter="editorial">Editorial</button>
+                <button class="galeria-filter-btn" data-filter="academico">Acadêmico</button>
+                <button class="galeria-filter-btn" data-filter="literario">Literário</button>
+                <button class="galeria-filter-btn" data-filter="exposicao">Exposições</button>
+            </div>
+        
+            <div class="galeria-grid">
+                <div class="galeria-item" data-category="editorial">
+                    <img src="Imagens/Livro 1.jpeg" alt="Primeiro compromisso como Assistente Editorial" class="galeria-img">
+                    <div class="galeria-legenda">
+                        <h4>Primeiro compromisso como Assistente Editorial</h4>
+                        <p>Editora Moderna, 1996</p>
+                    </div>
+                </div>
+
+                <div class="galeria-item" data-category="academico">
+                    <img src="Imagens/Fanzine.jpeg" alt="Diário do projeto Expressões Digitais" class="galeria-img">
+                    <div class="galeria-legenda">
+                        <h4>Diário do projeto Expressões Digitais</h4>
+                        <p>Fundação Bradesco, Cidade Escola Aprendiz, 2003</p>
+                    </div>
+                </div>
+
+                <div class="galeria-item" data-category="academico">
+                    <img src="Imagens/horários.jpeg" alt="Horário de trabalho encontrado na casa dos meus pais" class="galeria-img">
+                    <div class="galeria-legenda">
+                        <h4>Horário de trabalho, encontrado na casa dos meus pais</h4>
+                        <p>2003</p>
+                    </div>
+                </div>
+
+                <div class="galeria-item" data-category="academico">
+                    <img src="Imagens/clube do livro.jpeg" alt="Abertura da loja para os alunos do Clube do Comércio Justo" class="galeria-img">
+                    <div class="galeria-legenda">
+                        <h4>Abertura da loja para os alunos do Clube do Comércio Justo</h4>
+                        <p>Amarante, 2007</p>
+                    </div>
+                </div>
+                
+                <div class="galeria-item" data-category="editorial">
+                    <img src="Imagens/mari.jpg" alt="Mari, Betina Ruiz e Filomena Bento" class="galeria-img">
+                    <div class="galeria-legenda">
+                        <h4>Mari, Betina Ruiz e Filomena Bento</h4>
+                        <p>Atitude Terra Editora, 2014</p>
+                    </div>
+                </div>
+
+                <div class="galeria-item" data-category="exposicao">
+                    <img src="Imagens/gravuras.jpeg" alt="Exposição coletiva de gravura As palavras do corpo" class="galeria-img">
+                    <div class="galeria-legenda">
+                        <h4>Organização da exposição coletiva de gravura "As palavras do corpo", (Maria Teresa Horta), com duas das gravuras autorais</h4>
+                        <p>Centro de Artes e Ofícios Casa da Senhora Aninhas, Guimarães 2015</p>
+                    </div>
+                </div>
+
+                <div class="galeria-item" data-category="academico">
+                    <img src="Imagens/HaiKai.jpeg" alt="Escola Superior Artística Guimarães" class="galeria-img">
+                    <div class="galeria-legenda">
+                        <h4>Escola Superior Artística Guimarães</h4>
+                        <p>2015</p>
+                    </div>
+                </div>
+
+                <div class="galeria-item" data-category="literario">
+                    <img src="Imagens/Betina.jpg" alt="O Feminino na Poesia" class="galeria-img">
+                    <div class="galeria-legenda">
+                        <h4>O Feminino na Poesia</h4>
+                        <p>Editora Todas as Musas, 2018</p>
+                    </div>
+                </div>
+
+                <div class="galeria-item" data-category="literario">
+                    <img src="Imagens/umamulher.png" alt="Uma Mulherzinha, não. Um Mulherão!" class="galeria-img">
+                    <div class="galeria-legenda">
+                        <h4>Uma Mulherzinha, não. Um Mulherão!</h4>
+                        <p>Toma Aí Um Poema, 2022</p>
+                    </div>
+                </div>
+              
+                <div class="galeria-item" data-category="literario">
+                    <img src="Imagens/carta.png" alt="Cartas para crianças do Futuro" class="galeria-img">
+                    <div class="galeria-legenda">
+                        <h4>Cartas para crianças do Futuro</h4>
+                        <p>Editora Bambual, 2022</p>
+                    </div>
+                </div>
+
+                <div class="galeria-item" data-category="exposicao">
+                    <img src="Imagens/conviteolho.png" alt="Folheto da exposição Em dias de vento" class="galeria-img">
+                    <div class="galeria-legenda">
+                        <h4>Folheto da exposição "Em dias de vento"</h4>
+                        <p>Porto, espaço T, 2022</p>
+                    </div>
+                </div>
+
+                <div class="galeria-item" data-category="exposicao">
+                    <img src="Imagens/Exposição.png" alt="Participação em exposição de pintura de Filomena Bento" class="galeria-img">
+                    <div class="galeria-legenda">
+                        <h4>Participação em exposição de pintura de Filomena Bento</h4>
+                        <p>Celorico de Basto, 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta-galeria" class="bg-light">
+        <div class="container">
+            <div class="cta-section">
+                <h3>Gostou do meu trabalho?</h3>
+                <p>Com a experiência que acumulei, posso desenvolver o seu projeto.</p>
+                <a href="index.html#contato" class="btn-primary">Falar sobre Meu Projeto</a>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Betina Ruiz - Todos os direitos reservados</p>
+            <p>Professora de Português | Ghost Writer | Revisora</p>
+            <p>&copy; 2025 By Daniela Souza</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        function toggleMenu() {
+            hamburger.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+        }
+        
+        function closeMenu() {
+            hamburger.classList.remove('active');
+            mobileMenu.classList.remove('active');
+        }
+        
+        hamburger.addEventListener('click', toggleMenu);
+        
+        document.addEventListener('click', function(event) {
+            const isClickInsideNav = event.target.closest('nav');
+            const isHamburger = event.target.closest('.hamburger');
+            
+            if (!isClickInsideNav && mobileMenu.classList.contains('active')) {
+                closeMenu();
+            }
+        });
+
+        // Highlight menu ativo simples
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+            const menuLinks = document.querySelectorAll('.desktop-menu a, .mobile-menu a');
+            
+            menuLinks.forEach(link => {
+                link.classList.remove('active');
+                
+                if (currentPage === 'index.html' && link.getAttribute('href') === 'index.html#servicos') {
+                    link.classList.add('active');
+                } else if (currentPage === 'sobre.html' && link.getAttribute('href') === 'sobre.html') {
+                    link.classList.add('active');
+                } else if (currentPage === 'publicacoes.html' && link.getAttribute('href') === 'publicacoes.html') {
+                    link.classList.add('active');
+                } else if (currentPage === 'galeria.html' && link.getAttribute('href') === 'galeria.html') {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Filtro da galeria
+        const galeriaFilterBtns = document.querySelectorAll('.galeria-filter-btn');
+        const galeriaItems = document.querySelectorAll('.galeria-item');
+
+        galeriaFilterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active de todos os botões
+                galeriaFilterBtns.forEach(b => b.classList.remove('active'));
+                // Adiciona active ao botão clicado
+                btn.classList.add('active');
+                
+                const filter = btn.getAttribute('data-filter');
+                
+                galeriaItems.forEach(item => {
+                    const category = item.getAttribute('data-category');
+                    
+                    if (filter === 'all' || filter === category) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
